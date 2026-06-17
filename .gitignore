@@ -1,0 +1,8 @@
+.env
+session_cookies.json
+seen_rows.json
+bot.log
+__pycache__/
+*.pyc
+*.pyo
+*.db
